@@ -16,8 +16,8 @@ Instructions to install and configure the OS and required applications on a Rasp
 
 
 3. Place the micro-SD card in the appropriate slot of the board and boot for the first time using the following credentials:
- username: _ubuntu_   
- password: _ubuntu_  
+  username: _ubuntu_  
+  password: _ubuntu_  
 Do not forget to chenge the password, or (even better) create a new sudoer user and remove the old one.
 
 4. To set up the time, instal the NTP client using the following command:
