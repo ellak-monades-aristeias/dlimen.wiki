@@ -1,6 +1,6 @@
 Instructions to install and configure the OS and required applications on a Raspberry Pi 2 (Model B)
 
-* [Installing Ubuntu 14.04 server](##Installing Ubuntu 14.04 server on Raspberry Pi 2)
+* [Installing Ubuntu 14.04 server](#installing-ubuntu-1404-server-on-raspberry-pi-2)
 * [Installing Docker 1.7.1](#installing-docker-171-on-raspberry-pi-2-running-ubuntu-1404-server)
 
 ## Installing Ubuntu 14.04 server on Raspberry Pi 2
