@@ -60,6 +60,9 @@ and in the following promts, choose:
 7. _TODO_ Adding SWAP space
 Lorem ipsum.....  
 
-## Installing Docker 1.7.1 on Raspberry Pi 2 running Ubuntu 14.04 server
+## Installing Docker on Raspberry Pi 2 running Ubuntu 14.04 server
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+At the time of writing, the supported Docker version for this OS is 1.0.1. So, in order to install it, we simply run the following commamnd:
+  ```
+  sudo apt-get install docker.io
+  ```
