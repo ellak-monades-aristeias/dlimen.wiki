@@ -84,45 +84,45 @@ To upgrade to docker 1.7.1 do the following:
   ```  
   copy the following code:
   ```  
-    #!/bin/bash  
+  #!/bin/bash  
   
-    curl -L https://github.com/umiddelb/armhf/raw/master/Dockerfile.armv7 > Dockerfile  
+  curl -L https://github.com/umiddelb/armhf/raw/master/Dockerfile.armv7 > Dockerfile  
       
-    RESULT=1  
-    ITERATION=1  
-    echo $RESULT  
+  RESULT=1  
+  ITERATION=1  
+  echo $RESULT  
   
-    until [ $RESULT -eq 0 ]  
-        do  
-        echo "Iteration: $ITERATION"  
-        if make build ; then  
-            echo "Success !!"  
-	    RESULT=0  
-        else  
-            echo "FAIL !!"  
-	    RESULT=1  
-        fi  
-        ((ITERATION++))  
+  until [ $RESULT -eq 0 ]  
+      do  
+      echo "Iteration: $ITERATION"  
+      if make build ; then  
+          echo "Success !!"  
+	  RESULT=0  
+      else  
+          echo "FAIL !!"  
+          RESULT=1  
+      fi  
+      ((ITERATION++))  
+  
+      done  
+  
+  
+  echo "Making binaries..."  
+  make binary  
+
+  echo "Stopping docker.io..."  
+  service docker.io stop  
+
+  echo "Copying binaries to /usr/bin"  
+  sudo cp bundles/1.7.1/binary/docker-1.7.1 /usr/bin  
     
-        done  
-  
-  
-    echo "Making binaries..."  
-    make binary  
+  echo "Replacing old docker binaries.."  
+  (cd /usr/bin; sudo mv docker _docker; sudo ln -sf docker-1.7.1 docker)  
 
-    echo "Stopping docker.io..."  
-    service docker.io stop  
+  echo "Starting Docker service..."  
+  sudo service docker.io start  
 
-    echo "Copying binaries to /usr/bin"  
-    sudo cp bundles/1.7.1/binary/docker-1.7.1 /usr/bin  
-    
-    echo "Replacing old docker binaries.."  
-    (cd /usr/bin; sudo mv docker _docker; sudo ln -sf docker-1.7.1 docker)  
-
-    echo "Starting Docker service..."  
-    sudo service docker.io start  
-
-    echo "Done."  
+  echo "Done."  
   ```  
   make it exexutable and run
   ```  
