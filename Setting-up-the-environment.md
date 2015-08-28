@@ -96,11 +96,11 @@ To upgrade to docker 1.7.1 do the following:
         do  
         echo "Iteration: $ITERATION"  
         if make build ; then  
-            echo "Success !!";  
-	    RESULT=0;  
+            echo "Success !!"  
+	    RESULT=0  
         else  
-            echo "FAIL !!";  
-	    RESULT=1;  
+            echo "FAIL !!"  
+	    RESULT=1  
         fi  
         ((ITERATION++))  
     
