@@ -7,5 +7,5 @@
   * sudo apt-get install python-gobject
 
 ### Install
-  cd .../dlimen
+  cd .../dlimen  
   sudo python setup.py install
