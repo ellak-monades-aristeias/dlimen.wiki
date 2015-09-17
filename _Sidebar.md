@@ -8,7 +8,7 @@
   * Setting up the environment
     * [Installing Ubuntu 14.04 server](https://github.com/ellak-monades-aristeias/dlimen/wiki/Setting-up-the-environment#installing-ubuntu-1404-server-on-raspberry-pi-2)
     * [Installing Docker 1.0.1](https://github.com/ellak-monades-aristeias/dlimen/wiki/Setting-up-the-environment#installing-docker-on-raspberry-pi-2-running-ubuntu-1404-server)
-  * Setting up dLimen
+  * [Setting up dLimen] (https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide)
   * Setting up Owncloud
 * **Usage Guide**
   * Configuration
