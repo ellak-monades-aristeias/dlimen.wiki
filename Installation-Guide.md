@@ -1,3 +1,9 @@
+Instructions to install and configure the Owncloud and dLimen on a Raspberry Pi 2 (Model B) running Ubuntu 14.04 server and Docker 1.0.1
+
+* [Dockerized Owncloud](#dockerized-owncloud-installation)
+* [dLimen Installation](#install-dlimen)
+
+
 ## Dockerized Owncloud Installation
 
 1. Clone the Owncloud repository
@@ -40,7 +46,7 @@
   docker stop owncloud  
   ```  
 
-### Install dLimen
+## Install dLimen
 1. Clone the dLimen repository
   ```
   git clone https://github.com/ellak-monades-aristeias/dlimen.git  
