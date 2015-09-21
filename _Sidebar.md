@@ -11,7 +11,7 @@
   * [Setting up dLimen](https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide#install-dlimen)
   * [Setting up Owncloud](https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide#dockerized-owncloud-installation)
 * **Usage Guide**
-  * Configuration
-  * Instructions
+  * [Running dLimen and OC](https://github.com/ellak-monades-aristeias/dlimen/wiki/Usage-Guide#running-owncloud-with-dlimen)
+  * [Configurations and Notes](https://github.com/ellak-monades-aristeias/dlimen/wiki/Usage-Guide#configurations-and-notes)
 * [Acknowledgements](https://github.com/ellak-monades-aristeias/dlimen/wiki#acknowledgements)
 * [Licensing](https://github.com/ellak-monades-aristeias/dlimen/wiki#licensing)
