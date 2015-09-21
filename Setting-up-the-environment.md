@@ -68,3 +68,6 @@ At the time of writing, the supported Docker version for this OS is 1.0.1. So, i
   sudo apt-get install docker.io
   ```
 
+-------------------------------
+
+### You can now continue with the [Installation Guide](https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide)
