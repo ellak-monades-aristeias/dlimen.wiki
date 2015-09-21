@@ -70,4 +70,4 @@ At the time of writing, the supported Docker version for this OS is 1.0.1. So, i
 
 -------------------------------
 
-### You can now continue with the [Installation Guide](https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide)
+#### You can now continue with the [Installation Guide](https://github.com/ellak-monades-aristeias/dlimen/wiki/Installation-Guide)
