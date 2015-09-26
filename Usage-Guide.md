@@ -21,3 +21,4 @@
   - _device_list_ : return a list of the devices that are currently composing the storage pool  
   - _get_disk_space_ : return the free space of a given member of the pool  
   - _done_ : terminate the dLimen service 
+
