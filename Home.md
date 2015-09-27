@@ -11,6 +11,11 @@ Putting it all together in a Raspberry Pi 2 running Ubuntu 14.04 will deliver an
 ## Acknowledgements:
 This project is supported by the [Greek Free/Open Source Software Society (GFOSS)](https://ellak.gr/greek-free-open-source-software-societygfoss/)
 
+The project consists of 4 Work Packages:
+1. Environment Setup
+2. dLimen Service Development
+3. dLimen Client Service & OwnCloud Container implementation
+4. Documentation
 
 ## Licensing:
 
