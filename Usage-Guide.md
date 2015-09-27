@@ -9,7 +9,7 @@
   python /usr/local/bin/dlimen/client.py stop  
   ```  
 
-2. start the container with:
+2. Start the OwnCloud container with:
   ```
   docker start owncloud  
   ```
