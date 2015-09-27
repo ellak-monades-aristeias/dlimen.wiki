@@ -60,5 +60,6 @@ Instructions to install and configure the Owncloud and dLimen on a Raspberry Pi 
 
 3. Finish installation
   ```  
-  sudo python setup.py install  
+  sudo python setup.py install
+  sudo python setup.py dlimen    
   ```  
