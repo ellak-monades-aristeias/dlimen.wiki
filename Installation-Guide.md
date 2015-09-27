@@ -55,7 +55,7 @@ Instructions to install and configure the Owncloud and dLimen on a Raspberry Pi 
 
 2. Install the dependencies
   ```  
-  sudo apt-get install python-setuptools python-gobject  
+  sudo apt-get install -y python-setuptools python-gobject  
   ```
 
 3. Finish installation
