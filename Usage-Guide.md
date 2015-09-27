@@ -2,7 +2,7 @@
 
 1. Start dLimen by going to the cloned directory and running:
   ```
-  screen -d -m /usr/local/bin/dlimen/server.py  
+  screen -d -m python /usr/local/bin/dlimen/server.py  
   ```  
   When you want to stop the dLimen service give the following command:  
   ```  
@@ -18,6 +18,8 @@
   docker stop owncloud  
   ```  
   The first time you are going to login, you will be asked to enter a username and password for the admin account (you can also configure your database here, but by-default you start with SQLite).
+
+  Also, due to some bugs still present in the 1.0.1 version of docker, you may need to try and start the container a couple of times, before it actually starts.
 
   **Remember:** It is advisable to first stop OwnCloud and then dLimen if you are going to halt the system.
 
