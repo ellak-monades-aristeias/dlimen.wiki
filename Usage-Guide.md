@@ -9,9 +9,17 @@
   python /usr/local/bin/dlimen/client.py stop  
   ```  
 
-2. Start Owncloud as explained in the Setting Up guide. The first time you are going to login, you will be asked to enter a username and password for the admin account (you can also configure your database here, but by-default you start with SQLite).
+2. start the container with:
+  ```
+  docker start owncloud  
+  ```
+  and stop the container with  
+  ```
+  docker stop owncloud  
+  ```  
+  The first time you are going to login, you will be asked to enter a username and password for the admin account (you can also configure your database here, but by-default you start with SQLite).
 
-**Remember:** It is advisable to first stop OwnCloud and then dLimen if you are going to halt the system.
+  **Remember:** It is advisable to first stop OwnCloud and then dLimen if you are going to halt the system.
 
 ## Configurations and Notes
 
