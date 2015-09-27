@@ -25,7 +25,9 @@
 
 ## Configurations and Notes
 
-* In the **pool_path** variable in the config file of dLimen, the <username> has to be the same as your username in the OC database.  ( /var/www/owncloud-data/**<username>**/files/pool/ )
+dLimen config file is found in the following folder: _/usr/local/bin/dlimen/config.conf_
+
+* In the **pool_path** variable in the config file of dLimen, the _username_ has to be the same as your username in the OC database.  ( /var/www/owncloud-data/**_username_**/files/pool/ )
 
 * When adding new external drives or USB sticks, simply restart OwnCloud container, or create a cronjob to periodically check for new files in the storage pools.
 
