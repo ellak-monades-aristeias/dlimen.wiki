@@ -2,8 +2,12 @@
 
 1. Start dLimen by going to the cloned directory and running:
   ```
-  Lorem ipsum  
-  ```
+  screen -d -m /usr/local/bin/dlimen/server.py  
+  ```  
+  When you want to stop the dLimen service give the following command:  
+  ```  
+  python /usr/local/bin/dlimen/client.py stop  
+  ```  
 
 2. Start Owncloud as explained in the Setting Up guide. The first time you are going to login, you will be asked to enter a username and password for the admin account (you can also configure your database here, but by-default you start with SQLite).
 
